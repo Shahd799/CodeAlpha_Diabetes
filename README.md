@@ -12,7 +12,6 @@ An interactive Machine Learning web application designed to predict the likeliho
 - [Pipeline & Workflow](#pipeline--workflow)
 - [Project Structure](#project-structure)
 - [Local Installation & Setup](#local-installation--setup)
-- [Deployment](#deployment)
 
 ---
 
@@ -59,7 +58,7 @@ The project utilizes the **Early Stage Diabetes Risk Prediction Dataset** source
 Clone the repository:
 
 Bash
-git clone [https://github.com/your-username/diabetes-risk-prediction.git](https://github.com/your-username/diabetes-risk-prediction.git)
+git clone [https://github.com/Shahd799/CodeAlpha_Diabetes.git](https://github.com/Shahd799/CodeAlpha_Diabetes.git)
 cd diabetes-risk-prediction
 Install the required dependencies:
 
